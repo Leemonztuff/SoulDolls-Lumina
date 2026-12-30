@@ -82,7 +82,7 @@
     {"id":"chair_study","type":"chair","x":10.4,"z":6.6,"rotation":0,"opts":{"style":"chair"}},
     {"id":"rug_study","type":"rug","x":10.4,"z":8.4,"rotation":0,"opts":{"color":"blue","width":2.6,"length":2.6,"seed":2}},
     {"id":"bed_study","type":"bed","x":14.9,"z":9.1,"rotation":-1.5707963267948966,"opts":{"width":1.2,"length":2.2,"blanket":"blue","seed":3}},
-    {"id":"wardrobe_study","type":"wardrobe","x":15.7,"z":5.5,"rotation":-1.5707963267948966,"opts":{"kind":"wardrobe","width":1.4,"seed":6}},
+    {"id":"wardrobe_study","type":"wardrobe","x":15.7,"z":5.9,"rotation":-1.5707963267948966,"opts":{"kind":"wardrobe","width":1.4,"seed":6}},
     {"id":"torch_study_w","type":"wallTorch","x":2,"z":3.4,"rotation":1.5707963267948966,"dy":2.1,"opts":{"embers":false}},
     {"id":"torch_study_e","type":"wallTorch","x":16,"z":7.4,"rotation":-1.5707963267948966,"dy":2.1,"opts":{"embers":false}},
     {"id":"light_study","type":"light","x":9.6,"z":7.4,"dy":2.4,"color":"#ffd9a0","intensity":4,"distance":7,"flicker":0.06,"nightOnly":false}
